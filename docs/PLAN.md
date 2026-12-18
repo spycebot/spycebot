@@ -37,7 +37,7 @@ backed by real repositories, live websites and past work.
 - [x] List every repository: purpose, languages, activity, original work or coursework
 - [x] Read the READMEs, code structure, tests and deployment setup
 - [x] Shortlist the strongest projects and the skills each one demonstrates
-- [ ] Agree which private projects can be described publicly
+- [x] Agree which private projects can be described publicly
 
 ### 4. Websites and career history
 
@@ -51,7 +51,7 @@ backed by real repositories, live websites and past work.
 - [x] Introduction: who, what, where, and how to make contact
 - [x] Skills grouped by area, each linked to evidence
 - [x] Featured public projects
-- [ ] Featured private projects, once approved
+- [x] Featured private projects, approved by the owner
 - [x] Live websites
 - [x] Experience, education and certifications
 - [x] Visual elements that work in both light and dark themes

@@ -82,6 +82,16 @@ Turns web pages or text into MP3 audio, as a command-line tool or an importable 
 
 `Python` `Google Cloud Text-to-Speech` `Beautiful Soup`
 
+### 🔒 Private projects
+
+**Safety equipment inspection platform, Swan Net Gundry.** Replaces paper records for life raft and life jacket inspections and gas bottle tracking. In daily use on tablets, with technician sign-in, an audit trail, nightly off-site backups and more than 250 automated tests. `FastAPI` `PostgreSQL` `AWS`
+
+**Inspection sheet digitiser, Swan Net Gundry.** Uses an AI vision model to turn scanned paper inspection sheets into structured data, and flags uncertain or safety-critical values for a person to check. `Python` `Claude API`
+
+**Information Arbitrage.** The code behind the live site: four speech engines, background jobs, custom image processing and nearly 200 automated tests. `Flask` `Redis` `OpenCV`
+
+**Naive Mastermind.** Runs an AI agent that maintains its own website, with scripted updates, automatic rollback, health alerts and a documented threat model. `Linux` `Bash` `nginx`
+
 ## Live websites
 
 <table>
