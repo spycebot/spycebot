@@ -22,10 +22,10 @@ backed by real repositories, live websites and past work.
 
 ### 1. Access
 
-- [ ] Create a fine-grained personal access token: all repositories, read-only `Contents` and
+- [x] Create a fine-grained personal access token: all repositories, read-only `Contents` and
       `Metadata`, short expiry
-- [ ] Store it encrypted, outside this repository
-- [ ] Confirm it can list public and private repositories
+- [x] Store it encrypted, outside this repository
+- [x] Confirm it can list public and private repositories
 - [ ] Revoke it when the project is finished
 
 ### 2. Planning
@@ -34,34 +34,36 @@ backed by real repositories, live websites and past work.
 
 ### 3. Repository review
 
-- [ ] List every repository: purpose, languages, activity, original work or coursework
-- [ ] Read the READMEs, code structure, tests and deployment setup
-- [ ] Shortlist the strongest projects and the skills each one demonstrates
+- [x] List every repository: purpose, languages, activity, original work or coursework
+- [x] Read the READMEs, code structure, tests and deployment setup
+- [x] Shortlist the strongest projects and the skills each one demonstrates
 - [ ] Agree which private projects can be described publicly
 
 ### 4. Websites and career history
 
-- [ ] Identify public websites and confirm that each one loads
-- [ ] Review the LinkedIn profile for roles, education and certifications
+- [x] Identify public websites and confirm that each one loads
+- [x] Collect roles, education and certifications from shannonware.com
+- [ ] Compare them with the LinkedIn profile, which requires a sign-in to view
 - [ ] Confirm any details that cannot be verified from public sources
 
 ### 5. README
 
-- [ ] Introduction: who, what, where, and how to make contact
-- [ ] Skills grouped by area, each linked to evidence
-- [ ] Featured projects, public and private
-- [ ] Live websites
-- [ ] Experience, education and certifications
-- [ ] Visual elements that work in both light and dark themes
+- [x] Introduction: who, what, where, and how to make contact
+- [x] Skills grouped by area, each linked to evidence
+- [x] Featured public projects
+- [ ] Featured private projects, once approved
+- [x] Live websites
+- [x] Experience, education and certifications
+- [x] Visual elements that work in both light and dark themes
 
 ### 6. Verification
 
-- [ ] Check every link
+- [x] Check every link
 - [ ] Check the published profile on desktop and mobile, in light and dark themes
 
 ## Commit stages
 
 1. Planning document
-2. README content
-3. Visual polish
+2. README with public projects, websites and career history
+3. Approved private projects
 4. Fixes from verification
